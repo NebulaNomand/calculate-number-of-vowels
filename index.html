@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Vowel Counter</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            margin: 50px;
+            text-align: center;
+        }
+
+        .result {
+            margin-top: 20px;
+            font-weight: bold;
+            color: #2c3e50;
+        }
+
+        input[type="text"] {
+            width: 300px;
+            padding: 10px;
+        }
+
+        button {
+            padding: 10px 20px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Vowel Counter</h1>
+    <form method="POST">
+        <input type="text" name="user_input" placeholder="Enter your text here..." required>
+        <button type="submit">Count Vowels</button>
+    </form>
+
+    {% if count is not none %}
+    <div class="result">
+        <p>Original Text: "{{ text }}"</p>
+        <p>Total Vowels Found: {{ count }}</p>
+    </div>
+    {% endif %}
+</body>
+
+</html>
